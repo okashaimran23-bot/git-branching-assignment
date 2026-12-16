@@ -1,2 +1,1 @@
-# git-branching-assignment
-Git Branching Assignment
+Project guide from main branch
