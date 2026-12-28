@@ -1,1 +1,1 @@
-bad code
+valid code
